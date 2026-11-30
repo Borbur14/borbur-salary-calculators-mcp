@@ -1,0 +1,12 @@
+{
+  "name": "borbur-calculators",
+  "version": "1.2.0",
+  "description": "Read-only 2026 salary, tax and employer-cost calculators for Spain, the UAE, the US, the UK and Canada (31 tools, remote MCP server at borbur.net, no sign-in). Estimates, not tax advice.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "borbur": {
+      "httpUrl": "https://borbur.net/mcp",
+      "timeout": 30000
+    }
+  }
+}
