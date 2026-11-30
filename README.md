@@ -1,5 +1,10 @@
 # Borbur Salary & Tax Calculators (remote MCP server)
 
+[![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=borbur&config=eyJ1cmwiOiJodHRwczovL2JvcmJ1ci5uZXQvbWNwIn0%3D)
+[![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_Server-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=borbur&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fborbur.net%2Fmcp%22%7D)
+
+[![borbur.net salary, tax and employer cost calculators MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/net.borbur/salary-calculators/badges/score.svg)](https://glama.ai/mcp/connectors/net.borbur/salary-calculators)
+
 Free, read-only salary and tax calculators for Spain, the UAE, the US, the UK and Canada, served as a **remote MCP server**. No sign-in, no API key.
 
 - **Endpoint:** `https://borbur.net/mcp` (Streamable HTTP)
@@ -68,6 +73,13 @@ Example question: *"What is the net salary for 50,000 euros gross in Madrid in 2
 | `ai_agent_accountability_check` | Whether a company can say who answers for each AI agent it runs |
 
 Every result includes the matching borbur.net page in `source.page`, so assistants can cite it.
+
+## Listed in
+
+- Official MCP Registry: [`net.borbur/salary-calculators`](https://registry.modelcontextprotocol.io/v0/servers?search=net.borbur)
+- Glama: https://glama.ai/mcp/connectors/net.borbur/salary-calculators
+- mcpservers.org: https://mcpservers.org/servers/borbur-net-developers
+- cursor.directory: https://cursor.directory/plugins/borbur-salary-tax-calculators
 
 ## Notes
 
