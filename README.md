@@ -74,6 +74,39 @@ Example question: *"What is the net salary for 50,000 euros gross in Madrid in 2
 
 Every result includes the matching borbur.net page in `source.page`, so assistants can cite it.
 
+## Every tool also has a free web page
+
+The same calculations, with the rules and sources explained, on borbur.net (English · Spanish):
+
+| Tool | Web page |
+|---|---|
+| `spain_net_salary` | [Spain net salary calculator](https://borbur.net/tools/spain-net-salary-calculator/) · [Calculadora de sueldo neto](https://borbur.net/es/herramientas/calculadora-sueldo-neto/) · [by salary](https://borbur.net/tools/spain-net-salary/) |
+| `spain_beckham_law` | [Beckham Law calculator](https://borbur.net/tools/beckham-law-calculator/) · [Calculadora Ley Beckham](https://borbur.net/es/herramientas/calculadora-ley-beckham/) |
+| `spain_pension` | [Spain pension calculator](https://borbur.net/tools/spain-pension-calculator/) · [Calculadora de pensión de jubilación](https://borbur.net/es/herramientas/calculadora-pension-jubilacion/) |
+| `spain_minimum_wage_2027` | [Spain minimum wage 2027](https://borbur.net/topics/spain-minimum-wage-2027/) · [Salario mínimo 2027](https://borbur.net/es/temas/salario-minimo-2027/) |
+| `spain_visa_income` | [Spain visa income checker](https://borbur.net/tools/spain-visa-income-checker/) |
+| `spain_investment_tax` | [Spain investment tax calculator](https://borbur.net/tools/spain-investment-tax-calculator/) |
+| `spain_crypto_tax` | [Spain crypto tax calculator](https://borbur.net/tools/spain-crypto-tax-calculator/) · [Calculadora de impuestos de criptomonedas](https://borbur.net/es/herramientas/calculadora-impuestos-criptomonedas/) |
+| `dubai_salary_in_spain` / `spanish_salary_in_dubai` | [Dubai salary in Spain](https://borbur.net/tools/dubai-salary-in-spain/) · [Spanish salary in Dubai](https://borbur.net/tools/spanish-salary-in-dubai/) · [Spain vs Dubai guide](https://borbur.net/topics/spain-vs-dubai-salary/) |
+| `us_salary_in_spain` / `spanish_salary_in_the_us` | [US salary in Spain](https://borbur.net/tools/us-salary-in-spain/) · [Spanish salary in the US](https://borbur.net/tools/spanish-salary-in-the-us/) |
+| `uk_salary_in_spain` / `spanish_salary_in_the_uk` | [UK salary in Spain](https://borbur.net/tools/uk-salary-in-spain/) · [Spanish salary in the UK](https://borbur.net/tools/spanish-salary-in-the-uk/) |
+| `canada_salary_in_dubai` / `dubai_salary_in_canada` | [Canada salary in Dubai](https://borbur.net/tools/canada-salary-in-dubai/) · [Dubai salary in Canada](https://borbur.net/tools/dubai-salary-in-canada/) |
+| `uae_gratuity` | [UAE gratuity calculator](https://borbur.net/tools/uae-gratuity-calculator/) · [gratuity by years of service](https://borbur.net/tools/uae-gratuity/) |
+| `uae_golden_visa` | [UAE Golden Visa checker](https://borbur.net/tools/uae-golden-visa-checker/) |
+| `uae_gpssa_contribution` | [GPSSA contribution calculator](https://borbur.net/tools/gpssa-contribution-calculator/) |
+| `employer_cost` | [Employer cost calculator, 17 countries](https://borbur.net/tools/employer-cost-calculator/) · [Coste de un empleado para la empresa](https://borbur.net/es/herramientas/coste-empleado-empresa/) |
+| `relocation_cost` | [Relocation cost calculator](https://borbur.net/tools/relocation-cost-calculator/) |
+| `salary_tax_comparator` | [Salary tax comparator, 20 countries](https://borbur.net/tools/salary-tax-comparator/) · [Comparador de impuestos sobre el sueldo](https://borbur.net/es/herramientas/comparador-impuestos-sueldo/) |
+| `take_home_pay_by_country` | [Take-home pay by country](https://borbur.net/tools/take-home-pay-by-country/) · [Take-home pay index 2026](https://borbur.net/topics/take-home-pay-index-2026/) |
+| `tax_residency_days` | [Tax residency day counter](https://borbur.net/tools/tax-residency-day-counter/) |
+| `savings_inflation_bitcoin` | [Savings vs inflation vs Bitcoin](https://borbur.net/tools/savings-inflation-bitcoin-calculator/) |
+| `dhondt_seats` | [D'Hondt calculator](https://borbur.net/tools/dhondt-calculator/) · [Calculadora D'Hondt](https://borbur.net/es/herramientas/calculadora-dhondt/) |
+| `digital_money_glossary` | [Digital money glossary](https://borbur.net/topics/digital-money-glossary/) · [Glosario de dinero digital](https://borbur.net/es/temas/glosario-dinero-digital/) |
+| `digital_money_readiness_check` | [Digital money readiness check](https://borbur.net/tools/digital-money-readiness-check/) |
+| `ai_agent_accountability_check` | [AI agent accountability check](https://borbur.net/tools/ai-agent-accountability-check/) |
+
+All tools: [borbur.net/tools](https://borbur.net/tools/) · [herramientas en español](https://borbur.net/es/herramientas/sueldo-neto/) · [open data](https://borbur.net/data/) · [about the author](https://borbur.net/about/)
+
 ## Listed in
 
 - Official MCP Registry: [`net.borbur/salary-calculators`](https://registry.modelcontextprotocol.io/v0/servers?search=net.borbur)
