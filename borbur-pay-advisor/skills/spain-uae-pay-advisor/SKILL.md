@@ -1,6 +1,6 @@
 ---
 name: spain-uae-pay-advisor
-description: Answers personal pay questions for Spain and the UAE with exact 2026 figures - net salary in Spain, take-home pay, the Beckham Law saving, UAE end-of-service gratuity, a Dubai salary versus a Spanish one, and the full cost of a move. Use when someone asks what they will earn, keep or be owed in Spain or the UAE, or is weighing a job offer or a move between them.
+description: Answers personal pay questions for Spain and the UAE on 2026 rules. It covers net salary in Spain, take-home pay, the Beckham Law saving, UAE end-of-service gratuity, a Dubai salary compared with a Spanish one, and the full cost of a move. Use it when someone asks what they will earn, keep or be owed in Spain or the UAE, or is weighing a job offer or a move between them.
 ---
 
 # Spain and UAE pay advisor

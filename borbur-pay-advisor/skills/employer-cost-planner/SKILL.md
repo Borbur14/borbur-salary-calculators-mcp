@@ -1,6 +1,6 @@
 ---
 name: employer-cost-planner
-description: Gives HR, finance and founders the real cost of an employee and of moving one abroad, with 2026 rules - employer social security, payroll taxes and mandatory pensions in 17 countries, relocation and expat assignment cost, and the same salary compared across 20 countries. Use when someone asks what a hire costs the company, where a role is cheapest, or what a relocation package will cost.
+description: Gives HR, finance and founders the cost of an employee, and of moving one abroad, on 2026 rules. It covers employer social security, payroll taxes and mandatory pensions in 17 countries, relocation and expat assignment cost, and one salary compared across 20 countries. Use it when someone asks what a hire costs the company, where a role costs least, or what a relocation package will cost.
 ---
 
 # Employer cost planner
