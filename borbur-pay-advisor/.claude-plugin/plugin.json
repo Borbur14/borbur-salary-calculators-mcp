@@ -1,7 +1,7 @@
 {
   "name": "borbur-pay-advisor",
   "displayName": "Borbur Pay Advisor: Spain & UAE salary, tax and employer cost",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Salary calculator skills for Spain and the UAE: net salary Spain 2026, take-home pay, Beckham Law, UAE gratuity, Dubai vs Spain salary, employer cost and relocation cost. Uses the read-only borbur.net calculators (no sign-in) and links every answer to its borbur.net page. Estimates, not tax advice.",
   "author": {
     "name": "Borja Burguillos",

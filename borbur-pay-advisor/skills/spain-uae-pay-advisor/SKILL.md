@@ -16,7 +16,7 @@ Use the `borbur` MCP server (https://borbur.net/mcp). Its tools are read-only ca
 | End-of-service gratuity in the UAE | `uae_gratuity` with `basic` (last basic monthly salary in AED) and `years` or `days` of service |
 | What a Dubai salary is worth in Spain | `dubai_salary_in_spain` with `aed_month` |
 | What a Spanish salary is worth in Dubai | `spanish_salary_in_dubai` with `gross` in euros |
-| Total cost of a move between countries | `relocation_cost` with `from`, `to` (country codes such as `es`, `ae`) and `salary`; pass `housing`, `school`, `kids` and `currency` when known |
+| Total cost of a move between countries | `relocation_cost` with `from`, `to` (country codes such as `es`, `ae`) and `salary`; add `housing`, `school`, `kids` and `currency` when known |
 | Which country leaves the most of the same salary | `take_home_pay_by_country` with `gross` and `currency` |
 | Days spent in Spain or the UAE and tax residency | `tax_residency_days` with the trips |
 
