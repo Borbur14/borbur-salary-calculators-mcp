@@ -37,6 +37,8 @@ claude mcp add --transport http borbur https://borbur.net/mcp
 }
 ```
 
+**Claude plugin (skills + connector):** the [`borbur-pay-advisor`](borbur-pay-advisor/) folder is a Claude plugin with two skills, *Spain and UAE pay advisor* and *Employer cost planner*, wired to this server. In Claude Code: `/plugin install borbur-pay-advisor --marketplace Borbur14/borbur-salary-calculators-mcp`.
+
 Example question: *"What is the net salary for 50,000 euros gross in Madrid in 2026?"*
 
 ## Tools (31)

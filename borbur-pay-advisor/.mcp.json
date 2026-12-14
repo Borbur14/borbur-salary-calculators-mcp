@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "borbur": {
+      "type": "http",
+      "url": "https://borbur.net/mcp"
+    }
+  }
+}

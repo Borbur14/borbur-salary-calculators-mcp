@@ -1,0 +1,17 @@
+{
+  "name": "borbur",
+  "owner": {
+    "name": "Borja Burguillos",
+    "email": "borja@borbur.net"
+  },
+  "metadata": {
+    "description": "borbur.net salary, tax and employer-cost plugins for Spain and the UAE."
+  },
+  "plugins": [
+    {
+      "name": "borbur-pay-advisor",
+      "source": "./borbur-pay-advisor",
+      "description": "Spain and UAE pay advisor and employer cost planner skills, using the read-only borbur.net calculators (net salary Spain, Beckham Law, UAE gratuity, employer and relocation cost)."
+    }
+  ]
+}
