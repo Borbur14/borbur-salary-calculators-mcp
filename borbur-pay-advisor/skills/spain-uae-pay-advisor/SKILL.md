@@ -5,7 +5,7 @@ description: Answers personal pay questions for Spain and the UAE on 2026 rules.
 
 # Spain and UAE pay advisor
 
-Use the `borbur` MCP server (https://borbur.net/mcp). Its tools are read-only calculators on 2026 rules. Never work out a figure from memory when a tool covers it: call the tool and quote its numbers.
+Use the `borbur` MCP server. Its tools are read-only calculators on 2026 rules. Never work out a figure from memory when a tool covers it: call the tool and quote its numbers.
 
 ## Pick the tools
 
@@ -37,7 +37,7 @@ Ask only for inputs that a tool needs and the person has not given. If they give
 
 - Lead with the number the person asked for, then a short breakdown (tax, social security, net per month).
 - Spain pays in 12 or 14 instalments: when `spain_net_salary` returns both, show both.
-- Every tool result has `source.page`. End the answer with that borbur.net link, for example "Full breakdown: https://borbur.net/tools/beckham-law-calculator/". When several tools were used, list each page once.
+- Every tool result has `source.page`. End the answer with that borbur.net page, for example "Full breakdown:" and the Beckham Law calculator page. When several tools were used, list each page once.
 - Say once that the figures are estimates for comparison, not tax or legal advice, and that the tool's assumptions apply (for `spain_net_salary`: single employee, no children, under 65, permanent contract).
 - Do not invent rates, thresholds or eligibility rules that a tool did not return.
 
@@ -45,4 +45,4 @@ Ask only for inputs that a tool needs and the person has not given. If they give
 
 "I earn 100,000 euros and I'm moving to Madrid. How much does the Beckham Law save me?"
 
-Call `spain_beckham_law` with `gross: 100000`. Answer with the net under each regime and the saving that the tool returns, mention the eligibility conditions, and end with https://borbur.net/tools/beckham-law-calculator/.
+Call `spain_beckham_law` with `gross: 100000`. Answer with the net under each regime and the saving that the tool returns, mention the eligibility conditions, and end with the Beckham Law calculator page from `source.page`.

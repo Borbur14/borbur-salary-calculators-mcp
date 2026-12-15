@@ -7,13 +7,9 @@ Two skills that turn the free [borbur.net](https://borbur.net) salary and tax ca
 
 Every answer ends with the borbur.net page that shows the full calculation and its sources.
 
-## Install
+## Get it
 
-In Claude, add **Borbur Pay Advisor** from the plugin directory once it is listed. In Claude Code:
-
-```
-/plugin install borbur-pay-advisor --marketplace Borbur14/borbur-salary-calculators-mcp
-```
+Add **Borbur Pay Advisor** from the Claude plugin directory.
 
 ## What it connects to
 

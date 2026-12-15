@@ -5,7 +5,7 @@ description: Gives HR, finance and founders the cost of an employee, and of movi
 
 # Employer cost planner
 
-Use the `borbur` MCP server (https://borbur.net/mcp). Its tools are read-only calculators on 2026 rules. Quote the tool's figures rather than estimating.
+Use the `borbur` MCP server. Its tools are read-only calculators on 2026 rules. Quote the tool's figures rather than estimating.
 
 ## Pick the tools
 
@@ -24,11 +24,11 @@ Use the `borbur` MCP server (https://borbur.net/mcp). Its tools are read-only ca
 3. When several countries are compared, show a short table sorted from cheapest, as the tool returns it.
 4. Say what the tool leaves out. `employer_cost` excludes industry-rated accident insurance, health plans, visas and benefits. `relocation_cost` counts housing and school as 0 unless they are given.
 5. Name the exchange-rate basis when currencies were converted (the tools use ECB reference rates).
-6. End with the borbur.net page from `source.page`, for example https://borbur.net/tools/employer-cost-calculator/ or https://borbur.net/tools/relocation-cost-calculator/.
+6. End with the borbur.net page from `source.page`, such as the employer cost calculator or the relocation cost calculator page.
 7. Say once that the figures are estimates for budgeting and comparison, not tax, legal or payroll advice.
 
 ## Example
 
 "What does a 60,000 euro engineer cost us in Spain, Portugal and the UAE?"
 
-Call `employer_cost` with `salary: 60000`, `currency: "EUR"`, `countries: "es,pt,ae"`. Give the total cost per country from cheapest, the main line items, the exclusions, and end with https://borbur.net/tools/employer-cost-calculator/.
+Call `employer_cost` with `salary: 60000`, `currency: "EUR"`, `countries: "es,pt,ae"`. Give the total cost per country from cheapest, the main line items, the exclusions, and end with the employer cost calculator page from `source.page`.
