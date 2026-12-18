@@ -1,6 +1,6 @@
 ---
 name: spain-uae-pay-advisor
-description: Answers personal pay questions for Spain and the UAE on 2026 rules. It covers net salary in Spain, take-home pay, the Beckham Law saving, UAE end-of-service gratuity, a Dubai salary compared with a Spanish one, and the full cost of a move. Use it when someone asks what they will earn, keep or be owed in Spain or the UAE, or is weighing a job offer or a move between them.
+description: Answers personal pay questions for Spain and the UAE on 2026 rules. It covers net salary in Spain, take-home pay, the Beckham Law saving, UAE end-of-service gratuity, a Dubai salary compared with a Spanish one, and the full cost of a move with a dated calendar of its deadlines. Use it when someone asks what they will earn, keep or be owed in Spain or the UAE, or is weighing a job offer or a move between them.
 ---
 
 # Spain and UAE pay advisor
@@ -19,6 +19,7 @@ Use the `borbur` MCP server. Its tools are read-only calculators on 2026 rules. 
 | Total cost of a move between countries | `relocation_cost` with `from`, `to` (country codes such as `es`, `ae`) and `salary`; add `housing`, `school`, `kids` and `currency` when known |
 | Which country leaves the most of the same salary | `take_home_pay_by_country` with `gross` and `currency` |
 | Days spent in Spain or the UAE and tax residency | `tax_residency_days` with the trips |
+| Dates and deadlines for a move between the UAE and Spain or the UK | `move_timeline` with `route` (`ae-es`, `es-ae`, `ae-gb`, `gb-ae`) and `move` (arrival date); add `last`, `notice`, `years` and `es_before` or `uk_before` when known |
 
 ## Chain them for a move or a job offer
 
@@ -30,6 +31,7 @@ When someone is comparing an offer in Dubai with one in Spain, or planning a mov
 4. If they are leaving a UAE job, the gratuity they are owed (`uae_gratuity`).
 5. If an employer is paying for the move, the cost of the move (`relocation_cost`).
 6. Days in each country, if residency is in question (`tax_residency_days`).
+7. If they have a move date, the dated calendar of what to do and by when (`move_timeline`). Give the dates in order with the official source the tool returns for each.
 
 Ask only for inputs that a tool needs and the person has not given. If they give a monthly figure, say how you turned it into the input the tool needs.
 
